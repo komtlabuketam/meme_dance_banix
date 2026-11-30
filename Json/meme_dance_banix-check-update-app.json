@@ -1,0 +1,18 @@
+{
+  "data": {
+    "app_info": [
+      {
+        "what_news": "-MemeDance\n-Photo Dance Make",
+        "force_update": "true",
+        "package_name": "com.banix.photodance.memedance",
+        "version_code": 1,
+        "version_name": "1.0",
+        "new_package_name": "com.banix.photodance.memedance"
+      }
+    ]
+  },
+  "meta": {
+    "message": null,
+    "success": 1
+  }
+}
